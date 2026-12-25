@@ -41,40 +41,38 @@ Followinng technologies are used to built Tumin:
 ## Snapshots of Genius.AI:
 
 ### Home Page
-![image](https://github.com/Avinash0308/AviX/blob/main/ReadMe_Images/HomePage.png)
+![image](https://github.com/aman-Shukla01-ux/Genius.ai/blob/main/ReadMe_Images/HomePage.png)
 <br>
 ![image](https://github.com/Avinash0308/AviX/blob/main/ReadMe_Images/Testimonials.png)
 
 ### User Authentication
-![image](https://github.com/Avinash0308/AviX/blob/main/ReadMe_Images/UserAuthentication.png)
+![image](https://github.com/aman-Shukla01-ux/Genius.ai/blob/main/ReadMe_Images/UserAuthentication.png)
 
 ### Dashboard
-![image](https://github.com/Avinash0308/AviX/blob/main/ReadMe_Images/Dashboard.png)
+![image](https://github.com/aman-Shukla01-ux/Genius.ai/blob/main/ReadMe_Images/Dashboard.png)
 
 ### Conversation Feature
-![image](https://github.com/Avinash0308/AviX/blob/main/ReadMe_Images/Conversation.png)
+![image](https://github.com/aman-Shukla01-ux/Genius.ai/blob/main/ReadMe_Images/Conversation.png)
 
 ### Image Generation
-![image](https://github.com/Avinash0308/AviX/blob/main/ReadMe_Images/Image.png)
+![image](https://github.com/aman-Shukla01-ux/Genius.ai/blob/main/ReadMe_Images/Image.png)
 
 ### Video Generation
 
-![image](https://github.com/Avinash0308/AviX/blob/main/ReadMe_Images/Video.png)
+![image](https://github.com/aman-Shukla01-ux/Genius.ai/blob/main/ReadMe_Images/Video.png)
 
 ### Music Generation
-![image](https://github.com/Avinash0308/AviX/blob/main/ReadMe_Images/Music.png)
+![image](https://github.com/aman-Shukla01-ux/Genius.ai/blob/main/ReadMe_Images/Music.png)
 
 ### Code Generation
-![image](https://github.com/Avinash0308/AviX/blob/main/ReadMe_Images/Code.png)
+![image](https://github.com/aman-Shukla01-ux/Genius.ai/blob/main/ReadMe_Images/Code.png)
 
-### User Account
-![image](https://github.com/Avinash0308/AviX/blob/main/ReadMe_Images/Account.png)
 
 ### Upgrade Pop-Up
-![image](https://github.com/Avinash0308/AviX/blob/main/ReadMe_Images/Upgrade.png)
+![image](https://github.com/aman-Shukla01-ux/Genius.ai/blob/main/ReadMe_Images/Upgrade.png)
 
 ### Payment Gateway
-![image](https://github.com/Avinash0308/AviX/blob/main/ReadMe_Images/Payment.png)
+![image](https://github.com/aman-Shukla01-ux/Genius.ai/blob/main/ReadMe_Images/Payment.png)
 
 <br>
 
