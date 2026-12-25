@@ -2,12 +2,6 @@
 Genius is a state-of-art SaaS (Software as a Service) platform developed using five AI Tools.
 Genius can be used as a daily tool that can ease your life with its various and crazy functionalities.
 
-**Project Demo Link:** https://youtu.be/oM1PlYCPZS8
-
-**Project Link:** https://avix-pink.vercel.app/ [Not Fully Functioning]
-
-<br>
-
 ## Key Features
 
 - **Conversation :** Genius.Ai uses the Gemini API to support general conversational capabilities, allowing users to interact with the platform in a more intuitive, natural language format, enhancing user experience.
